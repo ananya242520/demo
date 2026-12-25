@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ananya Hiremath | Portfolio</title>
+<meta name="description" content="Portfolio of Ananya Hiremath, Computer Science Engineering student.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f4fa;--card:#fff;--ink:#241c33;--soft:#5d546e;--accent:#6b4aa0;--line:#e4dcee}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:16px/1.7 Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3,.logo{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.25}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav{position:sticky;top:0;z-index:5;background:rgba(247,244,250,.95);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:14px 6vw}
+.logo{font-size:1.4rem;text-decoration:none;color:var(--ink)}
+nav ul{display:flex;gap:22px;list-style:none}
+nav ul a{text-decoration:none;color:var(--soft);font-weight:600;font-size:.92rem}
+#menu{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font:inherit;color:var(--ink)}
+section{max-width:920px;margin:auto;padding:64px 24px}
+h2{font-size:2rem;margin-bottom:20px}
+#home{text-align:center;padding-top:56px}
+.photo{width:200px;height:250px;margin:0 auto 24px;border-radius:100px 100px 16px 16px;border:6px solid #fff;box-shadow:0 14px 34px #6b4aa030;background:#e6dcf3;overflow:hidden;display:grid;place-items:center;font:3rem Fraunces,serif;color:var(--accent);position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+h1{font-size:clamp(2.2rem,7vw,3.6rem)}
+.role{color:var(--accent);font-weight:600;margin:8px 0 18px}
+.intro{max-width:640px;margin:0 auto 26px;color:var(--soft)}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:12px 26px;border-radius:40px;font-weight:600;margin:4px;transition:transform .2s}
+.btn.alt{background:none;color:var(--accent);border:1px solid var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+.box,.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;margin-top:12px}
+dt{color:var(--soft)}dd{font-weight:600}
+.row{padding:18px 0;border-bottom:1px solid var(--line)}
+.row h3{margin-bottom:10px;font-size:1.15rem}
+.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.tags li{background:#fff;border:1px solid var(--line);border-radius:30px;padding:6px 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{border-top:5px solid var(--accent);transition:box-shadow .25s,transform .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #6b4aa025}
+.tagline{color:var(--accent);font-weight:600;margin:8px 0}
+.card p:last-child{color:var(--soft)}
+footer{text-align:center;padding:28px;border-top:1px solid var(--line);color:var(--soft);font-size:.9rem}
+@media(max-width:700px){
+#menu{display:block}
+nav{flex-wrap:wrap}
+nav ul{display:none;width:100%;flex-direction:column;gap:8px;padding-top:12px}
+nav ul.open{display:flex}
+section{padding:48px 20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#home">AH.</a>
+  <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <ul id="links">
+    <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<main>
+<section id="home">
+  <div class="photo">AH<img src="profile.jpg" alt="Portrait of Ananya Hiremath" onerror="this.remove()"></div>
+  <h1>Ananya Hiremath</h1>
+  <p class="role">Computer Science Engineering Student | Aspiring Software Developer | AI Enthusiast</p>
+  <p class="intro">Hello! I'm Ananya Hiremath, a third-year Computer Science and Engineering student at Maratha Mandal's Engineering College, Belagavi. I'm passionate about technology, artificial intelligence, software development and creating innovative solutions to real-world problems. I enjoy learning new technologies, exploring creative ideas and developing meaningful projects.</p>
+  <a class="btn" href="resume.html">View resume</a><a class="btn alt" href="#projects">See projects</a>
+</section>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I'm a passionate Computer Science and Engineering student who loves exploring new technologies and building innovative projects. I am particularly interested in Artificial Intelligence, web development and cybersecurity. I believe in continuous learning, improving my technical abilities and using technology to solve real-world challenges.</p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="box">
+    <h3>Maratha Mandal's Engineering College, Belagavi</h3>
+    <dl><dt>Degree</dt><dd>Bachelor of Engineering (B.E.)</dd><dt>Branch</dt><dd>Computer Science and Engineering</dd><dt>Current year</dt><dd>Third Year</dd><dt>Graduation</dt><dd>2028 (expected)</dd><dt>CGPA</dt><dd>7.8</dd></dl>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="row"><h3>Programming languages</h3><ul class="tags"><li>Python</li><li>C</li><li>Java</li></ul></div>
+  <div class="row"><h3>Web technologies</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+  <div class="row"><h3>Areas of interest</h3><ul class="tags"><li>Artificial Intelligence</li><li>Web Development</li><li>Software Development</li><li>Cybersecurity</li><li>Problem Solving</li></ul></div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="card"><h3>ReturnPath AI</h3><p class="tagline">Every Career Break Deserves a New Beginning.</p><p>An AI-powered career restart platform designed to help individuals return to the workforce after employment gaps. It analyzes existing skills, identifies skill gaps, recommends learning paths, generates updated resumes and helps users discover suitable job opportunities.</p></article>
+    <article class="card"><h3>APIShield</h3><p class="tagline">Secure Every API. Detect Every Threat.</p><p>An AI-powered API Security Intelligence Platform designed to analyze API security, identify vulnerabilities, detect sensitive information exposure, examine authentication security and provide security insights through an interactive dashboard.</p></article>
+    <article class="card"><h3>SmileCare</h3><p class="tagline">Software development project</p><p>A software development project focused on creating a user-friendly application.</p></article>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="box">
+    <dl><dt>Name</dt><dd>Ananya Hiremath</dd><dt>Email</dt><dd style="overflow-wrap:anywhere">ananyahiremath22@gmail.com</dd><dt>Location</dt><dd>Karnataka, India</dd></dl>
+    <p style="margin-top:18px"><a class="btn" href="mailto:ananyahiremath22@gmail.com">Email me</a></p>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="year">2026</span> Ananya Hiremath</footer>
+
+<script>
+const b=document.getElementById('menu'),l=document.getElementById('links');
+b.onclick=()=>b.setAttribute('aria-expanded',l.classList.toggle('open'));
+l.onclick=()=>{l.classList.remove('open');b.setAttribute('aria-expanded',false)};
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
